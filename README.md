@@ -3,6 +3,7 @@ DIY Open-Source Amateur Radio Walkie-Talkie powered by Raspberry Pi, Direwolf (A
 Walkie Pi 📻
 
 An open-source DIY handheld amateur radio transceiver powered by a Raspberry Pi 3 Model A+ and a Retevis RT5R, housed in a custom-designed 3D-printed enclosure.
+
 🚧 Status: Work in Progress & Testing!
 Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen software will be uploaded right after the first prototype has been printed, assembled, and tested.
 
