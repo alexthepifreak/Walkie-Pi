@@ -21,8 +21,6 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 🛠️ Bill of Materials (Hardware)
 
 
-
-
 • Raspberry Pi 3 Model A+ (Main single-board computer)
 
 • 3.5" Touch Display (RPI-35LCD) (480 × 320 px, GPIO stackable screen)
@@ -53,6 +51,7 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 
 
 • 3D-Printed Case & Engraved Buttons (PLA) + 4× M3 screws & hookup wire
+
 
 👨‍💻 About the Project
 
