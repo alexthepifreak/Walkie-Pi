@@ -12,21 +12,28 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 • 
 Voice Communication on the 2m & 70cm amateur radio bands
 •
+
 APRS (Direwolf): Send and receive text messages and GPS coordinates over RF
 • 
+
 SSTV: Transmit and receive real images via radio
 • 
+
 Live Voice Changer & custom call tones controlled via a 3.5" touchscreen UI
 
 🛠️ Bill of Materials (Hardware)
 
 •
+
 Raspberry Pi 3 Model A+ (Main single-board computer)
 • 
+
 3.5" Touch Display (RPI-35LCD) (480 × 320 px, GPIO stackable screen)
 •
+
 Retevis RT5R Dual-Band Transceiver (or similar 2m/70cm handheld radio)
 • 
+
 SABRENT USB External Sound Card (AU-MMSA) (Audio interface between Pi and radio)
 •
 1-Channel PC817 Optocoupler Module (Isolated PTT keying)
