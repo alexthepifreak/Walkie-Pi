@@ -52,7 +52,6 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 
 • 3D-Printed Case & Engraved Buttons (PLA) + 4× M3 screws & hookup wire
 
-
 👨‍💻 About the Project
 
 Designed and built by Alexander as a compact, portable open-source ham radio build for makers and amateur radio operators.
