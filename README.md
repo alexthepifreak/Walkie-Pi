@@ -18,7 +18,10 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 • Live Voice Changer & custom call tones controlled via a 3.5" touchscreen UI
 
 
+
+
 🛠️ Bill of Materials (Hardware)
+
 
 
 
