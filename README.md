@@ -9,7 +9,8 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 
 ✨ Planned Features
 
-• Voice Communication on the 2m & 70cm amateur radio bands
+• 
+Voice Communication on the 2m & 70cm amateur radio bands
 • APRS (Direwolf): Send and receive text messages and GPS coordinates over RF
 • SSTV: Transmit and receive real images via radio
 • Live Voice Changer & custom call tones controlled via a 3.5" touchscreen UI
