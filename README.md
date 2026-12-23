@@ -20,10 +20,13 @@ Verified 3D-printable .STL files, wiring diagrams, and Python touchscreen softwa
 • 
 3.5" Touch Display (RPI-35LCD) (480 × 320 px, GPIO stackable screen)
 • 
+
 Retevis RT5R Dual-Band Transceiver (or similar 2m/70cm handheld radio)
 • 
+
 SABRENT USB External Sound Card (AU-MMSA) (Audio interface between Pi and radio)
 • 
+
 1-Channel PC817 Optocoupler Module (Isolated PTT keying)
 • 
 MT3608 DC-DC Step-Up Boost Converter (Boosts 5V to 7.4V for the radio)
